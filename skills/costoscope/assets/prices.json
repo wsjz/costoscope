@@ -1,0 +1,286 @@
+{
+  "as_of": "2026-12-15",
+  "fx": {
+    "USD": 6.701737
+  },
+  "sources": {
+    "anthropic": {
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "read_at": "2026-12-15"
+    },
+    "kimi": {
+      "url": "https://www.kimi.com/resources/kimi-k3-1-pro-pricing",
+      "read_at": "2026-12-15"
+    },
+    "fx": {
+      "url": "https://open.er-api.com/v6/latest/USD",
+      "read_at": "2026-12-15"
+    },
+    "deepseek": {
+      "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+      "read_at": "2026-12-16"
+    }
+  },
+  "models": [
+    {
+      "provider": "anthropic",
+      "model": "claude-fable-5-2",
+      "currency": "USD",
+      "input": 8,
+      "output": 40,
+      "cache_write_5m": 10,
+      "cache_write_1h": 16,
+      "cache_read": 0.2,
+      "fast": {
+        "input": 16,
+        "output": 80,
+        "cache_write_5m": 20,
+        "cache_write_1h": 32,
+        "cache_read": 0.4
+      }
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-fable-5-1",
+      "currency": "USD",
+      "input": 10,
+      "output": 50,
+      "cache_write_5m": 12.5,
+      "cache_write_1h": 20,
+      "cache_read": 0.25
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-fable-5",
+      "currency": "USD",
+      "input": 10,
+      "output": 50,
+      "cache_write_5m": 12.5,
+      "cache_write_1h": 20,
+      "cache_read": 1
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-opus-5-5",
+      "currency": "USD",
+      "input": 4,
+      "output": 20,
+      "cache_write_5m": 5,
+      "cache_write_1h": 8,
+      "cache_read": 0.2,
+      "fast": {
+        "input": 8,
+        "output": 40,
+        "cache_write_5m": 10,
+        "cache_write_1h": 16,
+        "cache_read": 0.4
+      }
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-opus-5",
+      "currency": "USD",
+      "input": 5,
+      "output": 25,
+      "cache_write_5m": 6.25,
+      "cache_write_1h": 10,
+      "cache_read": 0.5,
+      "fast": {
+        "input": 10,
+        "output": 50,
+        "cache_write_5m": 12.5,
+        "cache_write_1h": 20,
+        "cache_read": 0.5
+      }
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-opus-4-8",
+      "currency": "USD",
+      "input": 5,
+      "output": 25,
+      "cache_write_5m": 6.25,
+      "cache_write_1h": 10,
+      "cache_read": 0.5
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-opus-4-7",
+      "currency": "USD",
+      "input": 5,
+      "output": 25,
+      "cache_write_5m": 6.25,
+      "cache_write_1h": 10,
+      "cache_read": 0.5
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-opus-4-6",
+      "currency": "USD",
+      "input": 5,
+      "output": 25,
+      "cache_write_5m": 6.25,
+      "cache_write_1h": 10,
+      "cache_read": 0.5
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-opus-4-5",
+      "currency": "USD",
+      "input": 5,
+      "output": 25,
+      "cache_write_5m": 6.25,
+      "cache_write_1h": 10,
+      "cache_read": 0.5
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5",
+      "currency": "USD",
+      "input": 2,
+      "output": 10,
+      "cache_write_5m": 2.5,
+      "cache_write_1h": 4,
+      "cache_read": 0.1
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5",
+      "currency": "USD",
+      "input": 2,
+      "output": 10,
+      "cache_write_5m": 2.5,
+      "cache_write_1h": 4,
+      "cache_read": 0.2
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-6",
+      "currency": "USD",
+      "input": 3,
+      "output": 15,
+      "cache_write_5m": 3.75,
+      "cache_write_1h": 6,
+      "cache_read": 0.3
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-haiku-5-5",
+      "currency": "USD",
+      "tiers": [
+        {
+          "prompt_tokens_up_to": 100000,
+          "input": 0.1,
+          "output": 0.5,
+          "cache_write_5m": 0.125,
+          "cache_write_1h": 0.2,
+          "cache_read": 0.01
+        },
+        {
+          "prompt_tokens_up_to": null,
+          "input": 0.5,
+          "output": 2.5,
+          "cache_write_5m": 0.625,
+          "cache_write_1h": 1,
+          "cache_read": 0.05
+        }
+      ]
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5",
+      "currency": "USD",
+      "input": 1,
+      "output": 5,
+      "cache_write_5m": 1.25,
+      "cache_write_1h": 2,
+      "cache_read": 0.1
+    },
+    {
+      "provider": "kimi",
+      "model": "k3.1-pro",
+      "currency": "CNY",
+      "input": 13,
+      "output": 68,
+      "cache_write_5m": 13,
+      "cache_write_1h": 26,
+      "cache_read": 1.3
+    },
+    {
+      "provider": "kimi",
+      "model": "k3.1-pro-highspeed",
+      "currency": "CNY",
+      "input": 26,
+      "output": 136,
+      "cache_write_5m": 26,
+      "cache_write_1h": 52,
+      "cache_read": 1.3
+    },
+    {
+      "provider": "kimi",
+      "model": "kimi-for-coding",
+      "currency": "CNY",
+      "input": 13,
+      "output": 68,
+      "cache_write_5m": 13,
+      "cache_write_1h": 26,
+      "cache_read": 1.3,
+      "assumed": true
+    },
+    {
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "currency": "CNY",
+      "input": 1,
+      "output": 4,
+      "cache_read": 0.02,
+      "cache_write_5m": 0,
+      "cache_write_1h": 0,
+      "aliases": [
+        "deepseek-v4-flash",
+        "deepseek-v4-flash-vision-exp"
+      ],
+      "time_tiers": {
+        "timezone": "Asia/Shanghai",
+        "windows": [
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "start": "09:00",
+            "end": "12:00"
+          },
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "start": "14:00",
+            "end": "18:00"
+          }
+        ],
+        "peak": {
+          "input": 2,
+          "output": 8,
+          "cache_read": 0.04,
+          "cache_write_5m": 0,
+          "cache_write_1h": 0
+        },
+        "off_peak": {
+          "input": 1,
+          "output": 4,
+          "cache_read": 0.02,
+          "cache_write_5m": 0,
+          "cache_write_1h": 0
+        }
+      }
+    }
+  ]
+}
