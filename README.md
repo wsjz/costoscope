@@ -97,6 +97,8 @@ claude plugin validate --strict skills
 python3 examples/make_demo.py /tmp/costoscope-demo
 ```
 
+Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for good first contributions and what to run before opening a PR.
+
 ## License
 
 MIT. The bundled Inter font is licensed under the SIL Open Font License 1.1; see [`skills/costoscope/assets/fonts/Inter-OFL.txt`](skills/costoscope/assets/fonts/Inter-OFL.txt).
