@@ -8,6 +8,10 @@ Costoscope turns the AI coding session logs already on your machine into an audi
 
 No account, no upload, no API key. Your logs and ledger stay local.
 
+![Costoscope report with synthetic Atlas demo data](docs/screenshot.png)
+
+*Synthetic “Atlas” demo data; no real logs or accounts are shown. Regenerate it with `python3 examples/make_demo.py`.*
+
 ## Install
 
 ### Claude Code
@@ -88,6 +92,7 @@ Data is stored under your application data directory by default (macOS: `~/Libra
 python3 -m unittest discover -s tests -p 'test_costoscope.py'
 claude plugin validate --strict .
 claude plugin validate --strict skills
+python3 examples/make_demo.py /tmp/costoscope-demo
 ```
 
 ## License
