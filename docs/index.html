@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Costoscope — cost ledger for AI coding agents</title>
+<style>
+  :root { color-scheme: dark; --bg:#0b0d14; --ink:#f4f5ff; --muted:#9b9dba; --accent:#8a8eff; --line:#242640; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(circle at 50% -10%, #20254d 0, var(--bg) 46rem); color:var(--ink); font:16px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width:1040px; margin:0 auto; padding:64px 24px 80px; }
+  .brand { letter-spacing:.14em; text-transform:uppercase; color:var(--accent); font-size:13px; font-weight:700; }
+  h1 { margin:14px 0 12px; font-size:clamp(2.2rem, 6vw, 4.5rem); line-height:1.02; letter-spacing:-.04em; }
+  p { max-width:720px; color:var(--muted); font-size:18px; }
+  .actions { display:flex; flex-wrap:wrap; gap:12px; margin:28px 0 36px; }
+  a.button { display:inline-block; padding:12px 18px; border:1px solid var(--line); border-radius:10px; color:var(--ink); text-decoration:none; font-weight:650; }
+  a.button.primary { background:var(--accent); border-color:var(--accent); color:#0b0d14; }
+  img { display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:12px; }
+  footer { margin-top:24px; color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">Costoscope</div>
+  <h1>Know which feature is burning your AI coding budget.</h1>
+  <p>Local-first cost reports for Claude Code, Kimi Code, DSH and Codex CLI. Price your own logs with dated official rates and trace spend to sessions, features/PRs, commits and modules. No account, no upload.</p>
+  <div class="actions">
+    <a class="button primary" href="demo/report.html">Open the interactive demo</a>
+    <a class="button" href="https://github.com/wsjz/costoscope">GitHub repository</a>
+  </div>
+  <img src="screenshot.png" alt="Costoscope report with synthetic demo data">
+  <footer>Synthetic “Atlas” demo data. Actual invoices stay separate from API list-price estimates.</footer>
+</main>
+</body>
+</html>

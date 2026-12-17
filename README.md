@@ -12,6 +12,8 @@ No account, no upload, no API key. Your logs and ledger stay local.
 
 *Synthetic “Atlas” demo data; no real logs or accounts are shown. Regenerate it with `python3 examples/make_demo.py`.*
 
+**[Open the interactive demo report →](https://wsjz.github.io/costoscope/demo/report.html)**
+
 ## Install
 
 ### Claude Code
