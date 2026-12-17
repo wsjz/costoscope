@@ -2,6 +2,8 @@
 
 **A local-first cost ledger for AI coding agents.**
 
+[![skills.sh](https://skills.sh/b/wsjz/costoscope)](https://skills.sh/wsjz/costoscope)
+
 Costoscope turns the AI coding session logs already on your machine into an auditable cost report. It discovers the tools you actually use, prices their token usage with dated official rate cards, and shows where the money went — by day, week, month, model, session, feature/PR, commit, and module.
 
 No account, no upload, no API key. Your logs and ledger stay local.
