@@ -9,12 +9,8 @@
     {
       "name": "costoscope",
       "description": "Local-first AI coding cost ledger: auto-discovers local agent logs, prices token usage from dated official rates, and builds an offline report by date, model, session, feature/PR, commit and module",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "source": "./",
-      "strict": false,
-      "skills": [
-        "./skills/costoscope"
-      ],
       "category": "development"
     }
   ]

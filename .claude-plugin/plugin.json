@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "costoscope",
+  "displayName": "Costoscope",
+  "version": "1.0.1",
+  "description": "A local-first cost ledger for AI coding agents: auto-discovers local session logs and builds an offline report by date, model, session, feature/PR, commit and module.",
+  "author": {
+    "name": "Akko"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ai-coding",
+    "cost-tracking",
+    "claude-code",
+    "codex-cli",
+    "kimi",
+    "deepseek",
+    "local-first"
+  ]
+}
